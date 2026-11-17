@@ -1,0 +1,27 @@
+# Vinyl Crates
+
+> Vinyl Crates is an iPhone app for DJs who play vinyl records. It imports a DJ's Discogs collection, shows the BPM, Camelot key and energy of every track, and in the DJ booth suggests what to play next with the exact pitch-fader setting and the key the record will land in. Free download with a 1-month free trial of Vinyl Crates Pro, then $1.99/month or $9.99/year (US). iPhone only. App Store: https://apps.apple.com/us/app/id6832427876
+
+Key facts:
+- Made for vinyl DJs (Latin, salsa, house, disco, hip-hop, R&B, soul). No controller, laptop or timecode needed; it does not connect to decks or mixers.
+- Booth: Best picks in three lanes (Same lane, Lift, Cool down) plus Left turn; each pick shows the pitch-fader % and resulting key.
+- Auto-listen recognises the record playing with Apple ShazamKit (listens ~8 s; first 90 s after a change, then every 30 s; switches after two matching listens; Undo). Audio is not recorded or stored.
+- Crates for each gig; suggestions come only from the crate; pull list.
+- b2b: share a crate with a 6-letter code; badges for records both DJs are bringing; partners can join without Pro. Live shared sets use both collections.
+- Sort and filter by BPM range, key (and compatible keys), style, genre, format, decade, language; duplicates finder.
+- Nights logged with plays in order and a tempo line; logging works offline and syncs later.
+- Without Pro: users keep your collection and can browse, search, sort and filter it with BPM and key. Listen and Auto-listen still work, you can log your nights, see your crates and pull lists, and join a partner's b2b crate. Pro is needed for next-record suggestions, adding records, importing from Discogs, BPM lookups, making or editing crates, hosting a b2b plan and live shared sets.
+- Tempos are shown between 70 and 140 BPM (half/double-time folded), except fast genres such as drum and bass.
+- Record data from Discogs. Vinyl Crates uses Discogs' API but is not affiliated with, sponsored or endorsed by Discogs.
+
+## Guides
+- [How to find the BPM of your vinyl records](https://vinylcrates.app/guides/find-bpm-of-vinyl-records/): counting, tap tempo, lookups, 33/45 and half-time traps, pitch-fader formula
+- [What should I play next? A vinyl DJ's checklist](https://vinylcrates.app/guides/what-to-play-next/): tempo reach, Camelot keys, energy direction, pitch changes key on turntables
+- [How to plan a b2b set on vinyl](https://vinylcrates.app/guides/plan-a-b2b-set/): lanes, turn formats, complementary crates, booth etiquette
+
+## App
+- [Vinyl Crates home](https://vinylcrates.app/): features, pricing, FAQ
+- [App Store listing](https://apps.apple.com/us/app/id6832427876)
+- [Support](https://vinylcrates.app/support/)
+- [Privacy Policy](https://vinylcrates.app/privacy/)
+- [Terms of Use](https://vinylcrates.app/terms/)
