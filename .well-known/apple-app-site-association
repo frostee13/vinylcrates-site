@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["QP36983W8Y.com.frostedsounds.crate"],
+        "components": [
+          { "/": "/auth", "comment": "Email links: sign-up confirmation, password reset, email change" },
+          { "/": "/auth/*" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": ["QP36983W8Y.com.frostedsounds.crate"] }
+}

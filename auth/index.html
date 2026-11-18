@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opening Vinyl Crates…</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0C0E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../img/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .auth{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:32px 24px;box-sizing:border-box;text-align:center}
+  .auth .box{max-width:380px;display:flex;flex-direction:column;align-items:center;gap:16px}
+  .auth h1{margin:0;font-size:26px;color:#ECEBE7}
+  .auth p{margin:0;color:#A3A6AA;line-height:1.5}
+  .auth .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:#ECEBE7;color:#0B0C0E;font-weight:600;text-decoration:none}
+  .auth .alt{color:#D9D9D6;font-size:15px}
+</style>
+</head>
+<body>
+<main class="auth" id="main">
+  <div class="box">
+    <img src="../img/icon-192.png" alt="" width="72" height="72" style="border-radius:16px">
+    <h1 id="title">Opening Vinyl Crates…</h1>
+    <p id="msg">If the app doesn't open by itself, tap the button.</p>
+    <a class="btn" id="open" href="vinylcrates://auth-callback">Open Vinyl Crates</a>
+    <a class="alt" href="https://apps.apple.com/us/app/id6832427876">Don't have it yet? Get Vinyl Crates</a>
+  </div>
+</main>
+<script>
+(function () {
+  // Supabase sends people here after they tap an email link. Hand everything (code, tokens, type, errors) to the app.
+  var tail = (location.search || "") + (location.hash || "");
+  var link = "vinylcrates://auth-callback" + tail;
+  document.getElementById("open").setAttribute("href", link);
+  var params = new URLSearchParams((location.hash || "").replace(/^#/, "") + "&" + (location.search || "").replace(/^\?/, ""));
+  var err = params.get("error_description");
+  if (err) {
+    document.getElementById("title").textContent = "That link didn't work";
+    document.getElementById("msg").textContent = err.replace(/\+/g, " ") + ". Open the app and try again.";
+    document.getElementById("open").setAttribute("href", "vinylcrates://");
+    return;
+  }
+  var isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (isApple) { setTimeout(function () { location.href = link; }, 150); }
+  else {
+    document.getElementById("title").textContent = "Open this on your iPhone";
+    document.getElementById("msg").textContent = "Vinyl Crates is an iPhone app. Open the email on your iPhone and tap the link there.";
+  }
+})();
+</script>
+</body>
+</html>
