@@ -1,6 +1,6 @@
 # Vinyl Crates
 
-> Vinyl Crates is an iPhone app for DJs who play vinyl records. It imports a DJ's Discogs collection, shows the BPM, Camelot key and energy of every track, and in the DJ booth suggests what to play next with the exact pitch-fader setting and the key the record will land in. Free download with a 1-month free trial of Vinyl Crates Pro, then $1.99/month or $9.99/year (US). iPhone only. App Store: https://apps.apple.com/us/app/id6832427876
+> Vinyl Crates is an iPhone app for DJs who play vinyl records. It imports a DJ's Discogs collection, shows the BPM, Camelot key and energy of every track, and in the DJ booth suggests what to play next with the exact pitch-fader setting and the key the record will land in. Free download with a 1-month free trial of Vinyl Crates Pro, then $1.99/month or $12.99/year (US). iPhone only. App Store: https://apps.apple.com/us/app/id6832427876
 
 Key facts:
 - Made for vinyl DJs (Latin, salsa, house, disco, hip-hop, R&B, soul). No controller, laptop or timecode needed; it does not connect to decks or mixers.
