@@ -1,13 +1,17 @@
 # Vinyl Crates
 
-> Vinyl Crates is an iPhone app for DJs who play vinyl records. It imports a DJ's Discogs collection, shows the BPM, Camelot key and energy of every track, and in the DJ booth suggests what to play next with the exact pitch-fader setting and the key the record will land in. Free with BPM and key on 25 records the user picks; Vinyl Crates Pro (every record measured, Auto-listen, unlimited planned sets) has a 1-month free trial, then $4.99/month or $29.99/year (US). iPhone only. App Store: https://apps.apple.com/us/app/id6832427876
+> Vinyl Crates is an iPhone app for DJs who play vinyl records: an assistant in the booth for when you run out of ideas or time. It imports a DJ's Discogs collection, shows the BPM, Camelot key and energy of every track, and in the DJ booth suggests what to play next with the exact pitch-fader setting and the key the record will land in. Free with BPM and key on 25 records the user picks; Vinyl Crates Pro (every record measured, Auto-listen, unlimited planned sets) has a 1-month free trial, then $4.99/month or $29.99/year (US). iPhone only. App Store: https://apps.apple.com/us/app/id6832427876
 
 Key facts:
 - Made for vinyl DJs (Latin, salsa, house, disco, hip-hop, R&B, soul). No controller, laptop or timecode needed; it does not connect to decks or mixers.
+- BPMs are triple-checked: Vinyl Crates' own tempo analysis of each song's preview is compared with FreqBlog and Deezer, and the track shows which sources agree. Each crate shows how many BPMs are sure; unsure ones can be analyzed by Vinyl Crates or checked by ear. At gigs the app measures the tempo too and flags anything more than 3% off. A BPM set by hand is never overwritten.
 - Booth: Best picks in three lanes (Same lane, Lift, Cool down) plus Left turn; each pick shows the pitch-fader % and resulting key.
 - Auto-listen (Pro) recognises the record playing with Apple ShazamKit, usually within a few seconds; expected records (Up next, picks) switch after one match, others after two; Undo; rests after 10 minutes of silence. Audio is not recorded or stored.
 - Set prep: plan a set in order from a crate (fader setting and key move between records, energy line), or describe the night and get a drafted set to adjust; Up next in the Booth follows the set.
-- Crates for each gig; suggestions come only from the crate; pull list.
+- Crates for each gig; suggestions come only from the crate; pull list; filters by BPM range (half/double time), genre and language.
+- Hide songs: one tap keeps intros, interludes and tracks you'd never play out of picks and planned sets; Auto-listen still recognises them.
+- Genre focus: stay on one genre from the crate for 15 minutes to open-ended, with ease in and ease out.
+- Never suggests a song already played tonight, including songs a b2b partner played.
 - b2b: share a crate with a 6-letter code; badges for records both DJs are bringing; partners can join without Pro. One shared set per b2b night, with each DJ's records marked.
 - Sort and filter by BPM range, key (and compatible keys), style, genre, format, decade, language; duplicates finder.
 - Nights logged with plays in order and a tempo line; logging works offline and syncs later.
@@ -21,7 +25,7 @@ Key facts:
 - [How to plan a b2b set on vinyl](https://vinylcrates.app/guides/plan-a-b2b-set/): lanes, turn formats, complementary crates, booth etiquette
 
 ## App
-- [Vinyl Crates home](https://vinylcrates.app/): features, pricing, FAQ
+- [Vinyl Crates home](https://vinylcrates.app/): the Booth, import, crates, features, pricing, FAQ
 - [App Store listing](https://apps.apple.com/us/app/id6832427876)
 - [Support](https://vinylcrates.app/support/)
 - [Privacy Policy](https://vinylcrates.app/privacy/)
